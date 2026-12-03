@@ -1,4 +1,4 @@
- �RiK8��m�0Dg�����8"��N����
+ �Ҏ̢��ı"mb�������4�.	8��K��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -880,11 +880,7 @@ force_paidp�
 Hobjl-lian*astrobox-resource-9798085746862f185d52:media/icons.pngBmedia/ab封面图.jpgJHobjlJ照片表盘J表盘J	二次元J动漫RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb9Zxmb9pZxmb10pZ
 xmrw5xringZxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
- io.github.micasiliconneko.hikoto一言	quick_app"MicaSiliconNeko*YiYan_miband2c723878:media/icon-E2-mid.pngBmedia/一言-封面.pngJ文本J	快应用J一言RxiaomiZxmb10pZxmb9pp�
-com.xunripic.watchXr图库	quick_app"YcFeller*
-XunriPhoto21a9aeb4:icon.pngB	cover.pngJ实用工具J图库J	快应用RxiaomiZxmb9pZxmb10Zxmb10nfcZxmrw5Z
-xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
-force_paidp�
+ io.github.micasiliconneko.hikoto一言	quick_app"MicaSiliconNeko*YiYan_miband2c723878:media/icon-E2-mid.pngBmedia/一言-封面.pngJ文本J	快应用J一言RxiaomiZxmb10pZxmb9pp�
 979872913021小米手环字体包库	watchface"
 shantuskat*astrobox-resource-9798729130212bb4c7ca:media/画板 3.pngBmedia/画板 1.pngJ字库J字体J	个性化J主题RxiaomiZxmb10pp�
 979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-979895704089208e344b:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
@@ -1500,10 +1496,6 @@ force_paidp�
 979851832216	洛天依	watchface"
 Hobjl-lian*astrobox-resource-9798518322162971d8c7:media/容器 613@1x.pngBmedia/洛天依宣传图.pngJHobjlJ表盘J	多样式RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
-com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
-piaolingge21599127:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle2a00cf60:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
 force_paidp�
@@ -1603,4 +1595,14 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 xmrw5xringZxmrw6Zxmb9pZxmb10pp�
 979844959152棱光	watchface"
 Funydesign*prism-band11-watchface2adb3f5c:media/icon-192x192.pngBmedia/cover-1200x800.pngJ数字J简约J	多配色JAODRxiaomiZxmb11b
+force_paidp�
+979851862141
+TXCN FRAME	watchface"txcn727-coder*astrobox-resource-97985186214122c51309:media/1000007662.pngBmedia/1000007667.pngJ	黑灰风J表盘J工业设计RxiaomiZxmb9pp�
+com.xunripic.watchXr图库	quick_app"YcFeller*
+XunriPhoto2352afc3:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫画RxiaomiZxmb9pZxmb10Zxmb10nfcZxmrw5Z
+xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
+force_paidp�
+com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
+piaolingge2b88d801:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp
